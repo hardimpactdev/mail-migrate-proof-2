@@ -1,0 +1,1 @@
+Required checks runs on pull_request and merge_group.
