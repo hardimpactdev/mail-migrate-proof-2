@@ -1,1 +1,1 @@
-Merge queue smoke fixture.
+Required checks runs on pull_request and merge_group.
