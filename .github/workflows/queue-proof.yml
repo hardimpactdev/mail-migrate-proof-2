@@ -1,0 +1,17 @@
+name: Queue proof
+
+on:
+  pull_request:
+    branches: [main]
+  merge_group:
+    types: [checks_requested]
+
+permissions: {}
+
+jobs:
+  required:
+    name: Required checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm GitHub dispatched the check
+        run: echo "Checked $GITHUB_SHA for $GITHUB_EVENT_NAME"
